@@ -670,10 +670,10 @@
     ]
   },
   {
-    "title": "Audio cleaning prototype",
+    "title": "Audio Cleaning App",
     "category": "ML & audio",
-    "summary": "An earlier web interface for cleaning audio. The later Audio Cleaner runs the filter in the browser.",
-    "language": "Python",
+    "summary": "Upload a recording, reduce steady hiss with a Python spectral filter, compare both versions and download a WAV.",
+    "language": "Python · Flask · React",
     "source": "https://github.com/r800360/Audio-Processing-Website",
     "links": [
       {
