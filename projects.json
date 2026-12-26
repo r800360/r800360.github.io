@@ -652,5 +652,37 @@
         "checked": "2026-12-26"
       }
     ]
+  },
+  {
+    "title": "PATHS machine learning",
+    "category": "ML & audio",
+    "summary": "My early machine learning notebooks include a Higgs-boson classification challenge and a housing data study.",
+    "language": "Jupyter Notebook",
+    "source": "https://github.com/r800360/PATHS-ML-Course-2023",
+    "links": [
+      {
+        "url": "https://r800360.github.io/PATHS-ML-Course-2023/",
+        "host": "GitHub Pages",
+        "label": "",
+        "status": "Live",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "title": "Audio cleaning prototype",
+    "category": "ML & audio",
+    "summary": "An earlier web interface for cleaning audio. The later Audio Cleaner runs the filter in the browser.",
+    "language": "Python",
+    "source": "https://github.com/r800360/Audio-Processing-Website",
+    "links": [
+      {
+        "url": "https://audio-processing-website.vercel.app/",
+        "host": "Vercel",
+        "label": "",
+        "status": "Live",
+        "checked": "2026-12-26"
+      }
+    ]
   }
 ]

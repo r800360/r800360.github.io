@@ -79,13 +79,13 @@ page('','','Rohan Sachdeva, software engineer. C++ performance, image compressio
 def project(p):
  cat=E(p['category']);lang=E(p['language']);t=E(p['title'])
  source=f'<a class="source" href="{href(p["source"])}">{gh} Source {ext}</a>' if p['source'] else ''
- return f'''<article class="project" id="{slug(p['title'])}" data-category="{cat}"><div><span class="stack">{cat}</span>
+ return f'''<article class="project" id="{slug(p['title'])}" data-category="{cat}" data-platforms="{E(" ".join(l["host"] for l in p["links"]))}"><div><span class="stack">{cat}</span>
 <h2>{t}</h2><span class="meta">{lang}</span></div><div><p>{E(p['summary'])}</p><div class="group">{source}{hosts(p)}</div></div></article>'''
 options=''.join(f'<option>{E(s)}</option>' for s in sorted({p['category'] for p in projects}))
 date=max([l.get('checked','') for p in projects for l in p['links']]+[''])
 page('projects','Projects','Browse software, hardware, robotics, experiments and interactive demos by Rohan Sachdeva.',
  intro('Projects','From high school experiments in microgravity to the tools I build today. Search by topic, language or project name.')+
- f'''<div class="tools"><input id="search" type="search" aria-label="Search projects" placeholder="Search projects or technologies">
+ f'''<noscript>All projects are listed below. Enable JavaScript to use the filters.</noscript><div class="tools"><input id="search" type="search" aria-label="Search projects" placeholder="Search projects or technologies">
  <select id="area" aria-label="Filter by field"><option value="">All fields</option>{options}</select>
  <button id="demo" class="filter" aria-pressed="false">Live demos</button><button id="reset" hidden>Reset</button></div>
  <p id="count" aria-live="polite">{len(projects)} projects</p><p id="empty" hidden>No matches. Try a different term or reset the filters.</p>'''+
@@ -111,7 +111,7 @@ for key,cat,title,related in notes:
  p=next((r for r in projects if r['title']==related),None)
  end=f'<div class="group"><a href="{href(p["source"])}">Source {ext}</a>{hosts(p)}</div>' if p and p['source'] else ''
  page('writing/'+key,title,title+' A field note by Rohan Sachdeva.',f'<article class="story"><p class="eyebrow">{cat} · {E(related)}</p><h1>{E(title)}</h1>{body}{end}<section><a href="/writing/">← All notes</a></section></article>','Writing')
-page('invited','Selected work','A selection shared by Rohan Sachdeva.','''<div class="story"><h1>Selected work</h1><p id="message" role="status">Checking invitation…</p>
+page('invited','Selected work','A selection shared by Rohan Sachdeva.','''<div class="story"><h1>Selected work</h1><noscript>Enable JavaScript to verify your invitation.</noscript><p id="message" role="status">Checking invitation…</p>
 <form hidden id="access"><label for="email">Invited email</label><div class="row"><input type="email" autocomplete="email" id="email" required maxlength="254"><button class="action" id="send">Continue</button></div></form>
 <button hidden id="leave" class="filter">Sign out</button><section id="shared"></section>
 <a href="/projects/">Browse public projects →</a></div><script src="/access.js"></script>''',private=True)

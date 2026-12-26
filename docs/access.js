@@ -29,18 +29,18 @@ function display(f){
    a.href=l.url;a.rel='noopener noreferrer';a.target='_blank';el.append(document.createElement('br'))
   }
  }
- const delay=until?Math.min(45000,Math.max(250,+new Date(until)-Date.now()+200)):45000
+ const delay=until?Math.min(45000,Math.max(5000,+new Date(until)-Date.now()+200)):45000
  timer=setTimeout(refresh,delay)
 }
 async function refresh(){
  clearTimeout(timer)
- if(!token)return
+ if(!token||document.hidden)return
  const prior=token
  try{
   const res=await fetch('https://firestore.googleapis.com/v1/projects/rohan-sachdeva-portfolio/databases/(default)/documents/views/'+id,{headers:{Authorization:'Bearer '+token},cache:'no-store',referrerPolicy:'no-referrer'})
   if(!res.ok)throw Error()
   const data=await res.json()
-  if(prior===token)display(data.fields)
+  if(prior===token&&!document.hidden)display(data.fields)
  }catch{
   clear();form.hidden=false;showNote('Access could not be confirmed. Check your connection, the invited address and the view’s expiry.')
  }
@@ -78,7 +78,7 @@ form.onsubmit=async e=>{
  }catch{code='';instruction();showNote('Sign-in did not complete. Check the address or request a new link later.')}
  finally{$('send').disabled=false}
 }
-$('leave').onclick=()=>{clear();form.hidden=false;showNote('Signed out of this view.')}
-addEventListener('pagehide',()=>{clear();form.hidden=false;form.reset()})
+$('leave').onclick=()=>{clear();form.hidden=false;form.reset();showNote('Signed out of this view.')}
+addEventListener('pagehide',()=>{clear();form.hidden=!valid;form.reset()})
 document.addEventListener('visibilitychange',()=>{if(document.hidden)box.replaceChildren();else if(token)refresh()})
 start()

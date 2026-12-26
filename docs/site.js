@@ -27,7 +27,7 @@ document.addEventListener('DOMContentLoaded',()=>{
   const term=search.value.trim().toLowerCase()
   let n=0,m=0
   for (const item of list){
-   const matches=(!cat.value||item.dataset.category===cat.value)&&(!term||term.split(/\s+/).every(w=>item.textContent.toLowerCase().includes(w)))&&(demo.ariaPressed!=='true'||item.querySelector('.good'))
+   const matches=(!cat.value||item.dataset.category===cat.value)&&(!term||term.split(/\s+/).every(w=>(item.textContent+' '+item.dataset.platforms).toLowerCase().includes(w)))&&(demo.ariaPressed!=='true'||item.querySelector('.good'))
    item.hidden=!matches
    if(matches){n++;m+=item.querySelectorAll('.host').length}
   }
