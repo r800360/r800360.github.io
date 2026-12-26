@@ -633,23 +633,23 @@
       {
         "url": "https://r800360.github.io/",
         "host": "GitHub Pages",
-        "status": "Pending",
+        "status": "Live",
         "label": "",
-        "checked": ""
+        "checked": "2026-12-26"
       },
       {
         "host": "Vercel",
         "url": "https://rohan-sachdeva-portfolio.vercel.app/",
         "label": "",
-        "checked": "",
-        "status": "Pending"
+        "checked": "2026-12-26",
+        "status": "Live"
       },
       {
         "url": "https://rohan-sachdeva-portfolio.web.app/",
         "host": "Firebase",
-        "status": "Pending",
+        "status": "Live",
         "label": "",
-        "checked": ""
+        "checked": "2026-12-26"
       }
     ]
   }
