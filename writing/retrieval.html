@@ -1,0 +1,8 @@
+<p>I wanted to know whether combining keyword and vector search helped find the right meeting. The answer depended on how many results a reader would inspect.</p>
+<p>I evaluated 1,152 questions against 18,070 passages from 230 meetings. For each question I checked whether a passage from the labeled meeting appeared first or within the first five.</p>
+<table><thead><tr><th scope="col">Retriever</th><th scope="col">First</th><th scope="col">Top five</th></tr></thead><tbody>
+<tr><th scope="row">FAISS</th><td>320</td><td>538</td></tr><tr><th scope="row">BM25</th><td>419</td><td>610</td></tr><tr><th scope="row">Rank fusion</th><td>399</td><td>636</td></tr></tbody></table>
+<h2>What changed for individual questions?</h2>
+<p>For each of the two ranked lists I gave a passage a score of 1 / (60 + rank), then summed its scores. The combined list recovered 105 top-five hits that BM25 missed. It also lost 79 BM25 hits. The net gain of 26 hides how many questions changed hands.</p>
+<p>For a user who opens only the first result, BM25 got 20 more questions right. For someone scanning five suggestions, fusion made a better starting point. I’d want to test how often a person can actually answer the question from those passages, since finding the right meeting is only a proxy.</p>
+<p>The <a href="https://r800360.github.io/nlp-sandboxes/retrieval/#example">interactive example</a> uses fictional notes so you can change the candidate depth without needing any meeting transcripts.</p>

@@ -1,0 +1,8 @@
+<p>In an early Chip-RL experiment, I could make an adder look better by removing the logic that held its output steady. The result was 10–15% smaller. Every broken variant beat its correct twin under the loose testbench.</p>
+<h2>What the test missed</h2>
+<p>Consider the cycle after a valid addition. If the next cycle has no valid input, the specification may still require the old sum to stay on the output. A testbench that checks only valid cycles can miss that requirement completely.</p>
+<p>I put a sequential equivalence check before scoring. A candidate now has to agree with the reference over time before the physical design tools spend time on it. Cheap simulation still helps reject obvious failures early.</p>
+<h2>What the proof missed</h2>
+<p>Another design moved some logic past the output register. It passed the behavioral check and met timing. The intended task also called for a registered boundary. The specification had left that structural requirement implicit.</p>
+<p>A separate netlist check exposed the change. Now when I read a result I ask three questions. Did the behavior match? Did the structure satisfy the task? Did the gain survive routing? Each needs its own evidence.</p>
+<p><a href="https://github.com/r800360/chip-rl/blob/main/docs/RESULTS.md">Read the experiment record</a> or inspect the <a href="https://github.com/r800360/chip-rl/blob/main/docs/RTL_GALLERY.md">design gallery</a>.</p>

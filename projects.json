@@ -1,0 +1,656 @@
+[
+  {
+    "title": "CacheScope",
+    "category": "Systems",
+    "language": "C++ · CMake",
+    "summary": "Measure how CPU cache size, memory access patterns and thread placement change latency.",
+    "source": "https://github.com/r800360/CacheScope",
+    "links": [
+      {
+        "url": "https://r800360.github.io/CacheScope/",
+        "host": "GitHub Pages",
+        "status": "Live",
+        "label": "App",
+        "checked": "2026-12-26"
+      },
+      {
+        "url": "https://r800360.github.io/CacheScope/example/report.html",
+        "host": "GitHub Pages",
+        "status": "Live",
+        "label": "Sample report",
+        "checked": "2026-12-26"
+      },
+      {
+        "url": "https://r800360.github.io/CacheScope/example/comparison.html",
+        "host": "GitHub Pages",
+        "status": "Live",
+        "label": "Compare runs",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "title": "Gaussian image compression",
+    "category": "Graphics",
+    "language": "C++23 · OpenGL",
+    "summary": "Fit an image with thousands of colored Gaussian splats, then render it at any resolution.",
+    "source": "https://github.com/r800360/gsic",
+    "links": [
+      {
+        "url": "https://r800360.github.io/gsic/",
+        "host": "GitHub Pages",
+        "status": "Live",
+        "label": "",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "title": "Chip-RL",
+    "category": "Hardware",
+    "language": "Python · Verilog",
+    "summary": "Search for faster, smaller circuits and prove each design still computes the right answer.",
+    "source": "https://github.com/r800360/chip-rl",
+    "links": [
+      {
+        "url": "https://r800360.github.io/chip-rl/",
+        "host": "GitHub Pages",
+        "status": "Live",
+        "label": "",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "title": "AutoPass",
+    "category": "Robotics",
+    "language": "Python · CARLA",
+    "summary": "Replay a simulated overtake and inspect which camera observations led the controller to pass or wait.",
+    "source": "https://github.com/r800360/autopass",
+    "links": [
+      {
+        "url": "https://r800360.github.io/autopass/",
+        "host": "GitHub Pages",
+        "status": "Live",
+        "label": "",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "title": "Meeting search & NLP",
+    "category": "ML & audio",
+    "language": "Python · FAISS · SQLite",
+    "summary": "Compare keyword and vector search on 1,152 meeting questions. Try sentiment classification and speech masking in the same collection.",
+    "source": "https://github.com/r800360/nlp-sandboxes",
+    "links": [
+      {
+        "url": "https://r800360.github.io/nlp-sandboxes/retrieval/",
+        "host": "GitHub Pages",
+        "status": "Live",
+        "label": "Search",
+        "checked": "2026-12-26"
+      },
+      {
+        "url": "https://r800360.github.io/nlp-sandboxes/speech/",
+        "host": "GitHub Pages",
+        "status": "Live",
+        "label": "Speech",
+        "checked": "2026-12-26"
+      },
+      {
+        "url": "https://r800360.github.io/nlp-sandboxes/sentiment/",
+        "host": "GitHub Pages",
+        "status": "Live",
+        "label": "Sentiment",
+        "checked": "2026-12-26"
+      },
+      {
+        "url": "https://r800360.github.io/nlp-sandboxes/",
+        "host": "GitHub Pages",
+        "status": "Live",
+        "label": "Index",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "title": "Silicon Lab",
+    "category": "Hardware",
+    "language": "SystemVerilog · Python",
+    "summary": "Step through a five-stage RISC-V pipeline, compare components and take a design to an FPGA.",
+    "source": "https://github.com/r800360/silicon-lab",
+    "links": [
+      {
+        "url": "https://r800360.github.io/silicon-lab/",
+        "host": "GitHub Pages",
+        "status": "Live",
+        "label": "",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "title": "Parallax",
+    "category": "Graphics",
+    "language": "C++20 · WebAssembly",
+    "summary": "Triangulate a scene from two cameras and inspect how reprojection error changes with camera pose.",
+    "source": "",
+    "links": [
+      {
+        "url": "https://parallax-cv.vercel.app/",
+        "host": "Vercel",
+        "status": "Live",
+        "label": "",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "title": "Rohawk",
+    "category": "Robotics",
+    "language": "Flight control · Electronics",
+    "summary": "Explore the feedback loop between attitude estimates, a PID controller and four motors on a quadcopter I built with a teammate.",
+    "source": "https://github.com/r800360/rohawk",
+    "links": [
+      {
+        "url": "https://r800360.github.io/rohawk/",
+        "host": "GitHub Pages",
+        "status": "Live",
+        "label": "",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "title": "Guided parafoil",
+    "category": "Robotics",
+    "language": "JavaScript · Simulation",
+    "summary": "Change the wind or invert the feedback sign and see a simulated payload drift away from its landing target.",
+    "source": "https://github.com/r800360/tuas-payload-sandbox",
+    "links": [
+      {
+        "url": "https://r800360.github.io/tuas-payload-sandbox/",
+        "host": "GitHub Pages",
+        "status": "Live",
+        "label": "",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "title": "Physics sandboxes",
+    "category": "Graphics",
+    "language": "JavaScript · Simulation",
+    "summary": "Vary a pendulum, roll a rigid body inside a bowl or deform an elastic sheet. Each experiment runs in the browser.",
+    "source": "https://github.com/r800360/physics-sandboxes",
+    "links": [
+      {
+        "url": "https://r800360.github.io/physics-sandboxes/pendulum/",
+        "host": "GitHub Pages",
+        "status": "Live",
+        "label": "Pendulum",
+        "checked": "2026-12-26"
+      },
+      {
+        "url": "https://r800360.github.io/physics-sandboxes/bowl/",
+        "host": "GitHub Pages",
+        "status": "Live",
+        "label": "Bowl",
+        "checked": "2026-12-26"
+      },
+      {
+        "url": "https://r800360.github.io/physics-sandboxes/sheet/",
+        "host": "GitHub Pages",
+        "status": "Live",
+        "label": "Sheet",
+        "checked": "2026-12-26"
+      },
+      {
+        "url": "https://r800360.github.io/physics-sandboxes/",
+        "host": "GitHub Pages",
+        "status": "Live",
+        "label": "Index",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "title": "C at the byte level",
+    "category": "Systems",
+    "language": "C · WebAssembly",
+    "summary": "Trace an off-by-one write and compare two ways to strip comments from a program. The index also lists demos available by request.",
+    "source": "https://github.com/r800360/c-systems-sandboxes",
+    "links": [
+      {
+        "url": "https://r800360.github.io/c-systems-sandboxes/",
+        "host": "GitHub Pages",
+        "status": "Live",
+        "label": "Index",
+        "checked": "2026-12-26"
+      },
+      {
+        "url": "https://r800360.github.io/c-systems-sandboxes/stack-corruption-debugging/",
+        "host": "GitHub Pages",
+        "status": "Live",
+        "label": "Stack",
+        "checked": "2026-12-26"
+      },
+      {
+        "url": "https://r800360.github.io/c-systems-sandboxes/comment-stripping-dfa/",
+        "host": "GitHub Pages",
+        "status": "Live",
+        "label": "Automaton",
+        "checked": "2026-12-26"
+      },
+      {
+        "url": "https://r800360.github.io/c-systems-sandboxes/c-comment-stripper/",
+        "host": "GitHub Pages",
+        "status": "Live",
+        "label": "Parser",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "title": "Sudoku solvers",
+    "category": "ML & audio",
+    "language": "Python · PyTorch",
+    "summary": "Compare constraint search with learned models on the same puzzle. This extends a team project with new models and a reproducibility study.",
+    "source": "",
+    "links": [
+      {
+        "url": "https://sudoku-solvers-955233257543.us-west1.run.app/",
+        "host": "Cloud Run",
+        "status": "Live",
+        "label": "",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "title": "Model Studio",
+    "category": "ML & audio",
+    "language": "Python · Signal processing",
+    "summary": "Inspect chord decoding, polyphonic continuation and source separation on short audio examples.",
+    "source": "",
+    "links": [
+      {
+        "url": "https://ml-model-studio-955233257543.us-west1.run.app/",
+        "host": "Cloud Run",
+        "status": "Live",
+        "label": "Studio",
+        "checked": "2026-12-26"
+      },
+      {
+        "url": "https://ml-model-studio-955233257543.us-west1.run.app/chord-trace/",
+        "host": "Cloud Run",
+        "status": "Live",
+        "label": "Chords",
+        "checked": "2026-12-26"
+      },
+      {
+        "url": "https://ml-model-studio-955233257543.us-west1.run.app/polyphonic-continuation/",
+        "host": "Cloud Run",
+        "status": "Live",
+        "label": "Notes",
+        "checked": "2026-12-26"
+      },
+      {
+        "url": "https://ml-model-studio-955233257543.us-west1.run.app/stereo-stem-separation/",
+        "host": "Cloud Run",
+        "status": "Live",
+        "label": "Stems",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "title": "Audio Cleaner",
+    "category": "ML & audio",
+    "language": "Signal processing · Web audio",
+    "summary": "Reduce steady hiss and brief bursts of noise while keeping the recording in the browser.",
+    "source": "",
+    "links": [
+      {
+        "url": "https://storage.googleapis.com/rs-audio-cleaner-2026-web/index.html",
+        "host": "Cloud Storage",
+        "status": "Live",
+        "label": "",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "title": "Actionmap",
+    "category": "Applications",
+    "language": "Civic technology",
+    "summary": "Find a congressional district, follow a seat through changes in representation and save reading in the browser.",
+    "source": "",
+    "links": [
+      {
+        "url": "https://actionmap-civic.vercel.app/",
+        "host": "Vercel",
+        "status": "Live",
+        "label": "",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "title": "Grubgrab",
+    "category": "Applications",
+    "language": "Marketplace · Web",
+    "summary": "Try a simulated surplus food marketplace from both sides. Reserve a bag, then see how pickup capacity changes.",
+    "source": "",
+    "links": [
+      {
+        "url": "https://grubgrab-market-demo.rohan-sachdeva500.chatgpt.site/",
+        "host": "ChatGPT Sites",
+        "status": "Live",
+        "label": "",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "title": "Workflow Execution Lab",
+    "category": "Applications",
+    "language": "Data workflows",
+    "summary": "Build a small dependency graph and see how a failed step changes which blocks can run next. A browser demo of workflow scheduling.",
+    "source": "",
+    "links": [
+      {
+        "url": "https://workflow-execution-lab-r800360.vercel.app/",
+        "host": "Vercel",
+        "status": "Live",
+        "label": "Lab",
+        "checked": "2026-12-26"
+      },
+      {
+        "url": "https://workflow-execution-lab-r800360.vercel.app/builder.html",
+        "host": "Vercel",
+        "status": "Live",
+        "label": "Builder",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "title": "Sideline Sidekick",
+    "category": "Applications",
+    "language": "Triton Software Engineering",
+    "summary": "A pocket reference for sideline volunteers, developed with UC San Diego Sports Medicine. This separate demo can take a minute to wake up.",
+    "source": "",
+    "links": [
+      {
+        "url": "https://dfm-sideline-sidekick.onrender.com/",
+        "host": "Render",
+        "status": "Live",
+        "label": "",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "title": "Connect Four",
+    "category": "Games",
+    "language": "JavaScript · Search",
+    "summary": "Play against my 2022 heuristic, then compare its moves with a depth-limited search.",
+    "source": "https://github.com/r800360/connect4-demo",
+    "links": [
+      {
+        "url": "https://r800360.github.io/connect4-demo/",
+        "host": "GitHub Pages",
+        "status": "Live",
+        "label": "",
+        "checked": "2026-12-26"
+      },
+      {
+        "url": "https://connect4-eosin.vercel.app/",
+        "host": "Vercel",
+        "status": "Live",
+        "label": "",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "title": "Choco Banana",
+    "category": "Games",
+    "language": "Constraint solving",
+    "summary": "Solve a grid puzzle where each shaded region must be rectangular and each unshaded region must break that rule.",
+    "source": "",
+    "links": [
+      {
+        "url": "https://choco-banana-solver.vercel.app/",
+        "host": "Vercel",
+        "status": "Live",
+        "label": "",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "title": "Cohabit",
+    "category": "Applications",
+    "language": "Web · Access control",
+    "summary": "Track household habits and decide which ones friends can see. A block takes precedence over a friendship.",
+    "source": "",
+    "links": [
+      {
+        "url": "https://cohabit-web.vercel.app/",
+        "host": "Vercel",
+        "status": "Live",
+        "label": "",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "title": "Scorekeeper",
+    "category": "Applications",
+    "language": "Web",
+    "summary": "Name two basketball teams, record twos and threes, and review a season of saved games.",
+    "source": "",
+    "links": [
+      {
+        "url": "https://scorekeeper-cyan.vercel.app/",
+        "host": "Vercel",
+        "status": "Live",
+        "label": "",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "title": "Currency converter",
+    "category": "Applications",
+    "language": "Web",
+    "summary": "A web version of my React Native app for converting between five currencies.",
+    "source": "",
+    "links": [
+      {
+        "url": "https://currency-converter-ten-vert.vercel.app/",
+        "host": "Vercel",
+        "status": "Live",
+        "label": "",
+        "checked": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "title": "RTL Reward Bench",
+    "category": "Hardware",
+    "language": "SystemVerilog · Verification",
+    "summary": "Compare eight ways to grade 69 hardware designs with known bugs. Which checks reward a broken design?",
+    "source": "https://github.com/r800360/rtl-reward-bench",
+    "links": []
+  },
+  {
+    "title": "Viterbi decoder",
+    "category": "Hardware",
+    "language": "SystemVerilog · Verification",
+    "summary": "Check a parameterized error-correcting link against a Python reference and measure the cost on an iCE40 FPGA.",
+    "source": "https://github.com/r800360/viterbi-fec-sv",
+    "links": []
+  },
+  {
+    "title": "Connect Four in hardware",
+    "category": "Hardware",
+    "language": "SystemVerilog · Verification",
+    "summary": "Prove seven game invariants and inject defects to make sure the checks catch them.",
+    "source": "https://github.com/r800360/connect4-sv",
+    "links": []
+  },
+  {
+    "title": "Three Booth multipliers",
+    "category": "Hardware",
+    "language": "SystemVerilog · Verification",
+    "summary": "Compare three ways to handle signed multiplication and predict the inputs where each design fails.",
+    "source": "https://github.com/r800360/booth-multiplier-sv",
+    "links": []
+  },
+  {
+    "title": "Carry-lookahead adders",
+    "category": "Hardware",
+    "language": "SystemVerilog · Verification",
+    "summary": "Compare hand-derived delays against simulated timing and check for glitches in gate-level logic.",
+    "source": "https://github.com/r800360/cla-adders-sv",
+    "links": []
+  },
+  {
+    "title": "Decimal clock",
+    "category": "Hardware",
+    "language": "SystemVerilog · Verification",
+    "summary": "Switch between conventional and decimal time and check calendar behavior across four simulated years.",
+    "source": "https://github.com/r800360/alarm-clock-sv",
+    "links": []
+  },
+  {
+    "title": "Error-correcting decoder",
+    "category": "Hardware",
+    "language": "SystemVerilog · Verification",
+    "summary": "Check every 12-bit input against a closed-form specification and test one-, two- and three-bit errors.",
+    "source": "https://github.com/r800360/booth-ecc-sv",
+    "links": []
+  },
+  {
+    "title": "Finite-state machines",
+    "category": "Hardware",
+    "language": "SystemVerilog · Verification",
+    "summary": "Search for compact state encodings, then test the resulting controllers against deliberately broken variants.",
+    "source": "https://github.com/r800360/fsm-design-sv",
+    "links": []
+  },
+  {
+    "title": "Note Rescue",
+    "category": "Systems",
+    "language": "Python",
+    "summary": "Recover and sort unsaved editor tabs from a large Notepad++ session.",
+    "source": "https://github.com/r800360/note-rescue",
+    "links": []
+  },
+  {
+    "title": "Desktop Rescue",
+    "category": "Systems",
+    "language": "Python",
+    "summary": "Organize a crowded Windows desktop with a repeatable sorting tool.",
+    "source": "https://github.com/r800360/desktop-rescue",
+    "links": []
+  },
+  {
+    "title": "Bookmark Rescue",
+    "category": "Systems",
+    "language": "Python",
+    "summary": "Normalize and deduplicate exported bookmarks across Chrome profiles without editing the originals.",
+    "source": "https://github.com/r800360/chrome-bookmark-rescue",
+    "links": []
+  },
+  {
+    "title": "README Maker",
+    "category": "Systems",
+    "language": "Python",
+    "summary": "Generate a README from project prompts while preserving useful existing text.",
+    "source": "https://github.com/r800360/readme-maker",
+    "links": []
+  },
+  {
+    "title": "Segment looper",
+    "category": "Systems",
+    "language": "Python",
+    "summary": "Loop a short section of a recording with a Python interface to mpv.",
+    "source": "https://github.com/r800360/youtube-segment-looper",
+    "links": []
+  },
+  {
+    "title": "Capillary lattices",
+    "category": "Experiments",
+    "language": "ISS research · 2022–23",
+    "summary": "Our high school team studied how liquid moves through a metal lattice. The archive preserves the geometry of the apparatus.",
+    "source": "https://github.com/r800360/ISSTeamD2022-23",
+    "links": []
+  },
+  {
+    "title": "Sound and dust",
+    "category": "Experiments",
+    "language": "ISS research · 2021–22",
+    "summary": "Our team used opposing speakers to study dust in microgravity. Leakage and dimming made a clear pattern difficult to establish.",
+    "source": "https://github.com/r800360/ISSTeamJ2021-22",
+    "links": []
+  },
+  {
+    "title": "Printing liquids in air",
+    "category": "Experiments",
+    "language": "ISS research · 2020–21",
+    "summary": "Our team coordinated pumps, a rotating needle and two cameras to investigate whether an interface could hold a liquid print together.",
+    "source": "https://github.com/r800360/ISS-L-VCS-2020",
+    "links": []
+  },
+  {
+    "title": "Makerspace robot",
+    "category": "Robotics",
+    "language": "C++ · Arduino",
+    "summary": "Connect accelerometer input and Bluetooth commands to a motor controller.",
+    "source": "https://github.com/r800360/MakerSpaceRobotCode",
+    "links": []
+  },
+  {
+    "title": "TESC knowledge index",
+    "category": "Systems",
+    "language": "Python · SQLite",
+    "summary": "Help incoming student leaders find old event plans by indexing documents, grouping duplicates by file ID and keeping links to the originals.",
+    "source": "https://github.com/UCSDTESC/tesc-knowledge-index",
+    "links": []
+  },
+  {
+    "title": "This website",
+    "category": "Applications",
+    "language": "Python · HTML · CSS",
+    "summary": "A static portfolio with a searchable project archive and a separate, invitation-only space for selected work.",
+    "source": "https://github.com/r800360/r800360.github.io",
+    "links": [
+      {
+        "url": "https://r800360.github.io/",
+        "host": "GitHub Pages",
+        "status": "Pending",
+        "label": "",
+        "checked": ""
+      },
+      {
+        "host": "Vercel",
+        "url": "https://rohan-sachdeva-portfolio.vercel.app/",
+        "label": "",
+        "checked": "",
+        "status": "Pending"
+      },
+      {
+        "url": "https://rohan-sachdeva-portfolio.web.app/",
+        "host": "Firebase",
+        "status": "Pending",
+        "label": "",
+        "checked": ""
+      }
+    ]
+  }
+]

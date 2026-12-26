@@ -1,0 +1,16 @@
+<p>“How fast is the cache?” sounds like a question with one answer. My first question back is whether the next load can start before the last one finishes.</p>
+<p>CacheScope links addresses into a chain. Each load tells the CPU where to look next. That dependency makes it difficult to hide a slow load behind independent work. A streaming loop answers a different question about how many bytes can move in parallel.</p>
+<h2>One laptop, three runs</h2>
+<p>I pinned the benchmark to logical CPU 0 on a Core Ultra 7 255H. I changed the size of the working set and repeated the sweep three times. These are the medians from each run, in nanoseconds per dependent load.</p>
+<table><thead><tr><th scope="col">Footprint</th><th scope="col">Run 1</th><th scope="col">Run 2</th><th scope="col">Run 3</th></tr></thead><tbody>
+<tr><th scope="row">24 KiB</th><td>2.39</td><td>3.09</td><td>3.11</td></tr>
+<tr><th scope="row">1.5 MiB</th><td>11.50</td><td>11.17</td><td>11.07</td></tr>
+<tr><th scope="row">12 MiB</th><td>30.50</td><td>37.79</td><td>39.38</td></tr>
+<tr><th scope="row">48 MiB</th><td>158.19</td><td>191.26</td><td>211.65</td></tr></tbody></table>
+<svg viewBox="0 0 540 169" role="img" aria-label="Median of three run medians, in nanoseconds. 24 KiB, 3.09. 1.5 MiB, 11.17. 12 MiB, 37.79. 48 MiB, 191.26." width="100%">
+<g fill="currentColor" font-size="16"><text x="0" y="34">24 KiB</text><text x="0" y="74">1.5 MiB</text><text x="0" y="114">12 MiB</text><text x="0" y="154">48 MiB</text></g>
+<g fill="#4776ee"><rect x="95" y="20" width="5.6" height="16"/><rect x="95" y="60" width="20.1" height="16"/><rect x="95" y="100" width="68" height="16"/><rect x="95" y="140" width="344.3" height="16"/></g>
+<g fill="currentColor" font-size="16" text-anchor="end"><text x="537" y="34">3.09 ns</text><text x="537" y="74">11.17 ns</text><text x="537" y="114">37.79 ns</text><text x="537" y="154">191.26 ns</text></g></svg>
+<p class="caption">Median of the three run medians at each footprint. The bars share a linear scale starting at zero.</p>
+<p>The 48 MiB footprint exceeded the reported 24 MiB last-level cache and varied by 53.46 ns across runs. At 1.5 MiB the spread was just 0.43 ns. A single number would hide which observation I could reproduce most closely.</p>
+<p>These measurements describe a particular access pattern on one laptop. I’d repeat the experiment on a target machine before using the curve to choose a data layout. The <a href="https://github.com/r800360/CacheScope/blob/main/docs/VALIDATION.md">run protocol and raw files</a> make that comparison possible.</p>

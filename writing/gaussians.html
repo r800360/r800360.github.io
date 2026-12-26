@@ -1,0 +1,7 @@
+<p>A pixel grid fixes the resolution of an image. In gsic I store something different. Each component has a center, two scales, a rotation and a color. Stretch a component along an edge and it can describe a long, narrow detail with a handful of parameters.</p>
+<h2>Where the time goes</h2><p>To encode an image, the optimizer adjusts thousands of these components until their combined colors approximate the target. Decoding only needs to evaluate the fitted components. That difference makes the approach interesting for images displayed many times.</p>
+<p>The C++23 implementation sums contributions without ranking a top set for each pixel. This removes sorting from the inner loop. The desktop version uses GPU compute when available and has a vectorized CPU path for machines without it.</p>
+<h2>How I compare the results</h2>
+<p>On the 45-image Image-GS benchmark, gsic reached 33.34 dB peak signal-to-noise ratio at 0.340 bits per pixel. The paper reported 32.99 dB at 0.366 bits per pixel. File size and reconstruction quality belong together here.</p>
+<p>I’m more cautious with the timing comparison. A 1,000-step run with 50,000 Gaussians took 7.90 seconds on my laptop GPU. The reference numbers come from a different GPU. I would run both implementations on the same device before attributing a speed difference to the algorithm alone.</p>
+<p><a href="https://github.com/r800360/gsic/blob/main/docs/benchmarks.md">Benchmark conditions</a> · <a href="https://github.com/r800360/gsic/blob/main/docs/architecture.md">Implementation notes</a></p>

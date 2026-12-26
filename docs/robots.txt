@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /invited/
+Sitemap: https://r800360.github.io/sitemap.xml

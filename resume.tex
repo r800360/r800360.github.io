@@ -1,0 +1,41 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.8in]{geometry}
+\usepackage{fontspec,xcolor,hyperref}
+\setmainfont{Calibri}
+\definecolor{blue}{HTML}{234FB5}
+\definecolor{ink}{HTML}{17202D}
+\hypersetup{colorlinks=true,urlcolor=blue,pdftitle={Rohan Sachdeva | Software engineer},pdfauthor={Rohan Sachdeva}}
+\pagestyle{empty}
+\setlength\parindent{0pt}
+\newcommand{\topic}[1]{\par\vspace{13pt}\textcolor{blue}{\large\bfseries #1}\par\vspace{2pt}{\color{blue}\hrule height .5pt}\vspace{2pt}}
+\newcommand{\row}[2]{\par\vspace{8pt}{\bfseries #1}\hfill{\small #2}\par\nobreak\vspace{1pt}}
+\begin{document}\color{ink}
+{\fontsize{28}{32}\selectfont\bfseries Rohan Sachdeva}\hfill{\large Software engineer}\par
+\vspace{4pt}
+\href{https://r800360.github.io/}{r800360.github.io}\quad
+\href{https://github.com/r800360}{GitHub}\quad
+\href{https://www.linkedin.com/in/rohanvsachdeva/}{LinkedIn and contact}
+\topic{Engineering and research}
+\row{Dexcom \enspace / \enspace Software Development Engineer Intern, Data Services}{June–September 2025}
+Co-developed a Java and Spring Boot tool that traced missing glucose data across five systems. Wrote partition-aware BigQuery queries and Bigtable prefix scans to distinguish gaps in storage from API failures. Tested recovery of stalled Dataflow jobs using Kafka offsets.
+\row{Voyager Laboratories \enspace / \enspace Co-founder and Software Engineer}{February–November 2025}
+Built a workflow editor with TypeScript and React Flow. Separated execution from the editor, checked dependencies before running a workflow and exposed results at each step so users could isolate failures.
+\row{UC San Diego, Duarte Lab \enspace / \enspace Machine Learning Researcher}{From August 2023}
+Built a Python benchmark for anomaly detection at a fixed false-positive budget. With 26 false positives among 2.69 million simulated background events, the autoencoder detected 8.5 times as many four-lepton signals as a Gaussian mixture model.
+\topic{Selected projects}
+\row{\href{https://r800360.github.io/CacheScope/}{CacheScope} \enspace / \enspace C++ and CPU performance}{}
+Built a portable memory benchmark with a shared desktop and command-line engine. Recorded three processor-pinned sweeps and compared dependent-load latency and false sharing in offline reports.
+\row{\href{https://r800360.github.io/gsic/}{Gaussian image compression} \enspace / \enspace C++23 and OpenGL}{}
+Implemented a GPU encoder and a vectorized CPU fallback. The codec reached 33.34 dB PSNR at 0.340 bits per pixel on the 45-image Image-GS benchmark.
+\row{\href{https://r800360.github.io/chip-rl/}{Chip-RL} \enspace / \enspace Python and Verilog}{}
+Required sequential equivalence before scoring circuit changes. Studied 1,752 routed designs across 15 benchmarks, comparing early timing estimates with post-route measurements.
+\topic{Open source and leadership}
+\row{\href{https://github.com/opencv/opencv/pull/31606}{OpenCV} \enspace / \enspace Android camera lifecycle}{December 2026}
+Reproduced a graphics resource issue on two devices and submitted a patch to release resources on the rendering thread. Checked 51 lifecycle transitions on Android API levels 21 and 36.
+\row{Triton Engineering Student Council \enspace / \enspace Software Developer, then VP Internal}{2023–2026}
+Contributed to account recovery and event registration. Built a Python and SQLite search tool that groups duplicate documents by ID and links incoming officers to the original event plans.
+\topic{Education}
+\row{University of California San Diego}{}
+M.S. in Computer Science \hfill 2026\par
+B.S. in Computer Science and Mathematics \hfill 2025
+\end{document}
